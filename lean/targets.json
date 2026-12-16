@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-165556-6195-ShiftMakesInfinitelyManyDoublyExponentialPowersOfTwoPrime",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "4f4266db76d57f3818d1056b89a989d8d62b3d27848c6adca3ad1822f71ba54c",
+      "source": {
+        "revision": "73e8abddf16cce7b743892fa9ff6181d1c4c1523",
+        "path": "README.md",
+        "sha256": "4411a2d2cbc47bf4039353025bfc15f013cd911b5515bde1c56b9e8988da11a8",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed page 111, in the paragraph beginning “There are difficulties in formulating a reasonable conjecture for infinite sequences”, the follow-up asking whether a shift makes infinitely many terms prime.",
+        "prior_credit": "Paul Erdős posed the question in his 1980 survey. Formal Conjectures records the natural-number formulation."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist a single $n\\in\\mathbb{N}$ such that $n+2^{2^k}$ is prime for infinitely many $k\\in\\mathbb{N}$?",
+          "title": "A shift making infinitely many doubly exponential powers of two prime (Erdős Problem 1209)",
+          "value": "Fix a single shift of the doubly exponential powers of two and ask whether it gives infinitely many prime terms."
+        },
+        "zh": {
+          "statement": "是否存在同一个 $n\\in\\mathbb{N}$，使得对无穷多个 $k\\in\\mathbb{N}$，$n+2^{2^k}$ 都是素数？",
+          "title": "使二的双指数幂无穷多项为素数的平移（埃尔德什问题 1209）",
+          "value": "形式化同一平移量下二的双指数幂有无穷多项为素数的存在性问题。"
+        }
+      }
+    }
+  }
 }
